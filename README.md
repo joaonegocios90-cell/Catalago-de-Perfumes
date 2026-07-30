@@ -97,3 +97,4 @@ supabase/migrations/         → SQL para criar o schema no Supabase
 - Contador de visualizações (`views_count`) e cliques no WhatsApp (`whatsapp_clicks`) —
   as colunas já existem no banco; falta instrumentar o site público para incrementá-las
 - Frontend público (a vitrine da loja) consumindo essas mesmas tabelas
+teste
